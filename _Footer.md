@@ -1,1 +1,1 @@
-![](https://github.com/JafetDS/Proyecto1Datos2SII2021/blob/main/Diagrama%20de%20Clase.png)
+.
